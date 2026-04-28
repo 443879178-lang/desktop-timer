@@ -1,0 +1,14 @@
+node_modules/
+out/
+dist/
+release/
+src/renderer/desktop-timer/
+coverage/
+.vscode/
+.idea/
+*.log
+.env
+.env.local
+Thumbs.db
+.DS_Store
+Desktop.ini
